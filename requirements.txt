@@ -1,0 +1,9 @@
+streamlit
+langchain
+langchain-community
+python-dotenv
+faiss-cpu
+sentence-transformers
+youtube-transcript-api
+huggingface-hub
+transformers
